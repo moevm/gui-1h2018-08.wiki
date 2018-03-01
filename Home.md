@@ -29,7 +29,7 @@ MVC - схема разделения данных приложения, пол�
 3.Протестировать программу.
 
 **Разработать архитектуру приложения (диаграмма компонентов + описание) **
-![](https://psv4.userapi.com/c834501/u18335626/docs/d13/41c7b465db5a/uml.png?extra=SjD_g9oE2cBQq9odN8cxiOSMySRIqrSJdYiH2k8KfA9p7e5OsHEhZKkANeNvK8PiwLJVNhUB80pG_4fL1u8tydVAlTaoVURuFcy7-e9JD6gm-ea09rmdpniRcK5-zlNT-k3EnK30bpAd)
+![](https://github.com/Isinmin/ALG_1/blob/master/uml.png)
 
 UML (использование MVC) + изображение интерфейса
 Отдельно программа (алгоритм, работа, вся «начинка», все скрыто от пользователя). Отдельно графический интерфейс (удобный, понятный, скрывающий реализацию)
